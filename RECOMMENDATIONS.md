@@ -21,7 +21,7 @@ The Recommendation Service uses neo4j database.The nodes are as follows:
 { "company_name":string,"policy_name":string,"min_age":integer,"max_age":integer,"sum-insured":integer,"premium":integer,"policy_term":integer
 }
 
-##Consuming Message Bus(CMB):
+## Consuming Message Bus(CMB):
 The Recommendation Service consumes information from Policy holder Dashboard and Insurance Company Dashboard.The Policy holder Dashboard provides all the information regarding the policy holder.The Insurance Company dashboard will provide the information with respect to the new policies added.
 
 ### Policy holder Dashboard's information consumed:
