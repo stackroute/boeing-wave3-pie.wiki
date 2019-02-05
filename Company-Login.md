@@ -9,8 +9,11 @@ On clicking the hyperlink "ARE YOU A INSURANCE PROVIDER?" it will redirect to th
 
 **Persistence Data Model**
 {
- "licenseNumber": string, 
+
+ "licenseNumber": string,
+ 
  "password" : string (hashed)
+
 }
 
 **Message Bus Producing**
@@ -18,6 +21,9 @@ Null
 
 **Consuming Message Bus**
 {
+
  "licenseNumber": ,
- "password" : 
+
+ "password" :
+ 
 }
