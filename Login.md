@@ -1,22 +1,33 @@
 Login
 
 Http Request:
+
 {
-"userName" : ,
+
+"userName" : , 
+
 "password":  ,
+
 }
 
-**PDM:**
+**Peristence Data Model:**
+
 {
-"userName" : ,
+"
+userName" : ,
+
 "password":  **Hashed**,
+
 }
 
-**MBP:**
+**Message Bus Producing:**
 { Null }
 
-**Cmb**
+**Consuming message bus**
 {
+
 "userName" : ,
+
 "password":  **Hashed**,
+
 }
