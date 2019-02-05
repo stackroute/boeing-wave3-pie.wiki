@@ -23,9 +23,9 @@
 **persistence data model**
 
 { 
-"_id" : number, 
+"InsuredId" : number, 
   
-"Name": "string",
+"Full Name": "string",
 
 "userName" : "string", 
 
@@ -48,9 +48,9 @@
 
 **MBP:**
 { 
-"_id" : number, 
+"insuredId" : number, 
  
- "Name": "string", 
+ "Full Name": "string", 
 
 "email" : "string", 
 
@@ -66,9 +66,9 @@
 
 **CMB:**
 { 
-"_id" : number, 
+"insuredId" : number, 
 
-  "Name": "string", 
+  "Full Name": "string", 
 
 "email" : "string", 
 
