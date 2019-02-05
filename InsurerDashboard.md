@@ -68,8 +68,8 @@ Body
    waitingPeriod: 3, 
    createdAt: today,
    updatedAt: today, 
-   createdBy: "maxbipa",
-   updatedBy: "maxbipa"
+   createdBy: "maxbupa",
+   updatedBy: "maxbupa"
 }
 
 
@@ -89,8 +89,8 @@ Body
    waitingPeriod: 3, 
    createdAt: today,
    updatedAt: today, 
-   createdBy: "maxbipa",
-   updatedBy: "maxbipa"
+   createdBy: "maxbupa",
+   updatedBy: "maxbupa"
 }
 
 
@@ -110,8 +110,8 @@ Body
    waitingPeriod: 3, 
    createdAt: today,
    updatedAt: today, 
-   createdBy: "maxbipa",
-   updatedBy: "maxbipa"
+   createdBy: "maxbupa",
+   updatedBy: "maxbupa"
 }
 
 4.Consuming Message Bus
