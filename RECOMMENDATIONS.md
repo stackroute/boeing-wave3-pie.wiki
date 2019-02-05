@@ -11,6 +11,10 @@ The Recommendation Service uses neo4j database to recommend policies to the poli
 }
 
 ## Data Persistence Model
+The Recommendation Service uses neo4j database.The nodes are as follows:
+* Insurance Company
+* Policies
+* User or policy holder
 
 
 ## Message Bus Providing(MBP):
