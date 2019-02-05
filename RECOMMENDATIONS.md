@@ -6,7 +6,7 @@ The Recommendation Service uses neo4j database to recommend policies to the poli
 { "user_id": integer,"policy_id":integer,"company_id":integer,"age":integer,"location":string
 }
 
- ##HTTP Response:
+## HTTP Response:
 { "company_name":string,"policy_name":string,"min_age":integer,"max_age":integer,"sum-insured":integer,"premium":integer,"policy_term":integer
 }
 
