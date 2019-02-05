@@ -4,7 +4,7 @@ Search uses external or hypothetical database for response to search request. Th
 
 Policy
 { policyId: Number, policyName: String,members:String,companyName:String, sumInsured: Number, cashlessHospitals: Number, monthlyPremium: Number, yearlyPremium: Number, diseasesCovered: <Disease>, minAge: Number, maxAge: Number,
-waitingPeriod: Number, createdAt: TimeStamp, updatedAt: TimeStamp, createdBy: String, updatedBy: String,}
+waitingPeriod: Number, createdAt: TimeStamp, updatedAt: TimeStamp, createdBy: String, updatedBy: String}
 
 ###############################################################################
 We need disease array to define diseases covered, So we create a separate document for it.
@@ -22,7 +22,7 @@ Http request
 {
 policyName: String,
 disease: String,
-companyName: String,
+insurerName: String,
 age: Number
 }
 
@@ -32,7 +32,7 @@ HTTP response
 policyId: Number,
 policyName: String,
 policyType: String,
-companyName: String,
+insurerName: String,
 waitingPeriod: Number,
 diseasesCovered: <Disease>,
 monthlyPremium: Number,
@@ -53,7 +53,7 @@ PMB
 policyId: Number,
 policyName: String,
 members: String,
-companyName: String,
+insurerName: String,
 waitingPeriod: Number,
 diseasesCovered: String,
 monthlyPremium: Number,
@@ -67,7 +67,7 @@ CMB
 policyId: Number,
 policyName: String,
 members: String,
-companyName: String,
+insurerName: String,
 waitingPeriod: Number,
 diseasesCovered: String,
 monthlyPremium: Number,
