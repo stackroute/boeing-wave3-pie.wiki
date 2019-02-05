@@ -52,7 +52,7 @@ PMB
 {
 policyId: Number,
 policyName: String,
-policyType: String,
+members: String,
 companyName: String,
 waitingPeriod: Number,
 diseasesCovered: String,
@@ -66,7 +66,7 @@ CMB
 {
 policyId: Number,
 policyName: String,
-policyType: String,
+members: String,
 companyName: String,
 waitingPeriod: Number,
 diseasesCovered: String,
