@@ -2,7 +2,7 @@
 ## Description
 ### On landing page once clicking on login button,It will redirect to user login page.If you are new user,you have to register first. Following fields should be filled.
 
-"Name": ,
+"Full Name": ,
 
 "userName" : **primary**, 
 
