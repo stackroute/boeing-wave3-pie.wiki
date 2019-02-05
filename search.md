@@ -3,7 +3,7 @@ Search uses external or hypothetical database for response to search request. Th
 ###############################################################################
 
 Policy
-{ policyId: Number, policyName: String,policyType:String,companyName:String, sumInsured: Number, cashlessHospitals: Number, monthlyPremium: Number, yearlyPremium: Number, diseasesCovered: <Disease>, minAge: Number, maxAge: Number,
+{ policyId: Number, policyName: String,members:String,companyName:String, sumInsured: Number, cashlessHospitals: Number, monthlyPremium: Number, yearlyPremium: Number, diseasesCovered: <Disease>, minAge: Number, maxAge: Number,
 waitingPeriod: Number, createdAt: TimeStamp, updatedAt: TimeStamp, createdBy: String, updatedBy: String,}
 
 ###############################################################################
@@ -20,10 +20,10 @@ User_story - search service
 
 Http request
 {
-policyName,
-disease,
-companyName,
-age
+policyName: String,
+disease: String,
+companyName: String,
+age: Number
 }
 
 
