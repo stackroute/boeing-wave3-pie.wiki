@@ -1,22 +1,16 @@
-###############################################################################
-Search uses external or hypothetical database for response to search request. The Collection's name is Policy whose documents consists features of policies with their types. The results are displayed using cards. The data model is done this way. 
-###############################################################################
+#Search uses external or hypothetical database for response to search request. The Collection's name is Policy whose documents consists features of policies with their types. The results are displayed using cards. The data model is done this way. 
 
 Policy
 { policyId: Number, policyName: String,members:String,companyName:String, sumInsured: Number, cashlessHospitals: Number, monthlyPremium: Number, yearlyPremium: Number, diseasesCovered: <Disease>, minAge: Number, maxAge: Number,
 waitingPeriod: Number, createdAt: TimeStamp, updatedAt: TimeStamp, createdBy: String, updatedBy: String}
 
-###############################################################################
-We need disease array to define diseases covered, So we create a separate document for it.
+#We need disease array to define diseases covered, So we create a separate document for it.
 
-###############################################################################
 Disease
 { diseaseName: String}
 
-###############################################################################
-Documentation for user story
+#Documentation for user story
 User_story - search service
-###############################################################################
 
 Http request
 {
