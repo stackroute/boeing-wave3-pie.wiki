@@ -1,4 +1,4 @@
-## ### # 1.Persistant Data Model
+# 1.Persistant Data Model
 
 1a)Policy
 {  policyId: Number,
@@ -24,7 +24,10 @@
 {
 diseaseName:String
 }
-
+1a)Hospital
+{
+hospitalName:String;
+}
 
 2a)GET Request
 
