@@ -1,0 +1,120 @@
+1.Persistant Data Model
+
+1a)Policy
+{  policyId: Number,
+   policyName: String,
+   insurerName: String,
+   member:String, 
+   sumInsured: Number, 
+   cashlessHospitals: Number,
+   monthlyPremium: Number, 
+   yearlyPremium: Number, 
+   diseasesCovered: <Disease>, 
+   minAge: Number,
+   maxAge: Number,
+   waitingPeriod: Number, 
+   createdAt: TimeStamp,
+   updatedAt: TimeStamp, 
+   createdBy: String,
+   updatedBy: String
+}
+
+1a)Disease
+{
+diseaseName:String
+}
+
+
+2a)GET Request
+
+http://localhost:8080/api/v1/insurer/myPolicies
+
+2a)GET Response
+
+{  "policyId": 1, 
+   "policyName": "Cancer_safe",
+   "insurerName":"Maxbupa",
+   "member":"self", 
+   "sumInsured": "5000", 
+   "cashlessHospitals": "250",
+   "monthlyPremium": "5433", 
+   "yearlyPremium": "60000", 
+   diseasesCovered: ["cancer","accident"], 
+   minAge: "25",
+   maxAge: "60",
+   waitingPeriod: 3, 
+   createdAt: today,
+   updatedAt: today, 
+   createdBy: "maxbupa",
+   updatedBy: "maxbupa"
+}
+
+
+2b)POST Request
+http://localhost:8080/api/v1/insurer/addPolicy
+Body
+
+{  "policyId": 1, 
+   "policyName": "Cancer_safe",
+   "insurerName":"Maxbupa",
+   "member":"self", 
+   "sumInsured": "5000", 
+   "cashlessHospitals": "250",
+   "monthlyPremium": "5433", 
+   "yearlyPremium": "60000", 
+   diseasesCovered: ["cancer","accident"], 
+   minAge: "25",
+   maxAge: "60",
+   waitingPeriod: 3, 
+   createdAt: today,
+   updatedAt: today, 
+   createdBy: "maxbipa",
+   updatedBy: "maxbipa"
+}
+
+
+2b)POST Response
+
+{  "policyId": 1, 
+   "policyName": "Cancer_safe",
+   "insurerName":"Maxbupa",
+   "member":"self", 
+   "sumInsured": "5000", 
+   "cashlessHospitals": "250",
+   "monthlyPremium": "5433", 
+   "yearlyPremium": "60000", 
+   diseasesCovered: ["cancer","accident"], 
+   minAge: "25",
+   maxAge: "60",
+   waitingPeriod: 3, 
+   createdAt: today,
+   updatedAt: today, 
+   createdBy: "maxbipa",
+   updatedBy: "maxbipa"
+}
+
+
+3.Message Bus Publishing
+{
+   "policyId": 1, 
+   "policyName": "Cancer_safe",
+   "insurerName":"Maxbupa",
+   "member":"self", 
+   "sumInsured": "5000", 
+   "cashlessHospitals": "250",
+   "monthlyPremium": "5433", 
+   "yearlyPremium": "60000", 
+   diseasesCovered: ["cancer","accident"], 
+   minAge: "25",
+   maxAge: "60",
+   waitingPeriod: 3, 
+   createdAt: today,
+   updatedAt: today, 
+   createdBy: "maxbipa",
+   updatedBy: "maxbipa"
+}
+
+4.Consuming Message Bus
+Null
+
+
