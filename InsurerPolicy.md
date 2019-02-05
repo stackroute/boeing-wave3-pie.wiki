@@ -1,4 +1,4 @@
-1.Persistant Data Model
+## ### # 1.Persistant Data Model
 
 1a)Policy
 {  policyId: Number,
@@ -9,7 +9,7 @@
    cashlessHospitals: Number,
    monthlyPremium: Number, 
    yearlyPremium: Number, 
-   diseasesCovered: <Disease>, 
+   diseasesCovered: [Disease]* 1. # ## ### , 
    minAge: Number,
    maxAge: Number,
    waitingPeriod: Number, 
