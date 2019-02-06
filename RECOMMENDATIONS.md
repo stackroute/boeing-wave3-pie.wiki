@@ -9,8 +9,8 @@ For a user(insured), the system should recommend:
 * policies bases on existing illness and age
 * policies bases on existing illness and gender
 * policies bases on existing age and gender
-*similar policies with the existing insurer(the user shouldn't hold similar/same policies )(this applies to all recommendations)
-*all above recommendations should apply to insured dependants
+* similar policies with the existing insurer(the user shouldn't hold similar/same policies )(this applies to all recommendations)
+* all above recommendations should apply to insured dependants
 
 
 
