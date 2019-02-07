@@ -13,6 +13,9 @@ _User Detail_ ---------------------------------------------->User Authentication
 _Company Detail Add_---------------------------------------->Search Service<br>
 _Company Detail Add_---------------------------------------->Recomandation Service<br>
 
+<br><br>
+<h3>Steps for kafka configurations:</h3>
+1. pom.xml : Add dependencies : <br>
 
 
 
