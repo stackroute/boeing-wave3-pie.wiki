@@ -11,5 +11,9 @@
 4. When insured port to some other policy he should update the policy list of his own and at the same time insured 
    list of insurer(both privious and new insurer) should be updated.
 
+5. HttpStatus code should be given as 200(OK) in order to pass the object to front-end.
+
+
+
  
 
