@@ -13,6 +13,8 @@
 
 5. HttpStatus code should be given as 200(OK) in order to pass the object to front-end.
 
+6. For the MatDialog to pop up the new component,the component which should be shown in the pop up , should be added in the entryComponents in the app.module.ts
+
 
 
  
